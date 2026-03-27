@@ -57,7 +57,7 @@ function openGift() {
     particleCount: 120,
     spread: 90,
     origin: { y: 0.55 },
-    colors: ['#ff4d8d', '#ff85b3', '#ff3cac', '#ffffff', '#ffaacc'],
+    colors: ['#0ea5e9', '#7dd3fc', '#0284c7', '#ffffff', '#bae6fd'],
   });
 
   // Second burst with delay
@@ -67,14 +67,14 @@ function openGift() {
       spread: 70,
       angle: 60,
       origin: { x: 0.1, y: 0.55 },
-      colors: ['#ff4d8d', '#ffd6e7', '#ffffff'],
+      colors: ['#0ea5e9', '#e0f2fe', '#ffffff'],
     });
     confetti({
       particleCount: 80,
       spread: 70,
       angle: 120,
       origin: { x: 0.9, y: 0.55 },
-      colors: ['#ff4d8d', '#ffd6e7', '#ffffff'],
+      colors: ['#0ea5e9', '#e0f2fe', '#ffffff'],
     });
   }, 300);
 
@@ -87,7 +87,7 @@ function specialDay() {
     particleCount: 200,
     spread: 120,
     origin: { y: 0.6 },
-    colors: ['#ff4d8d', '#ff85b3', '#ff3cac'],
+    colors: ['#0ea5e9', '#7dd3fc', '#0284c7'],
   });
 }
 
@@ -115,7 +115,7 @@ function specialDay() {
       dx:   (Math.random() - 0.5) * 0.3,
       dy:   -0.15 - Math.random() * 0.25,
       alpha: 0.1 + Math.random() * 0.5,
-      hue:   330 + Math.random() * 30,
+      hue:   190 + Math.random() * 30,
     };
   }
 

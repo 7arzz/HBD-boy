@@ -7,15 +7,15 @@
 
 /* ── TOKENS ─────────────────────────────────── */
 :root {
-  --pink: #ff4d8d;
-  --pink-light: #ff85b3;
-  --pink-glow: rgba(255, 77, 141, 0.45);
-  --pink-soft: rgba(255, 77, 141, 0.12);
-  --bg: #060608;
-  --bg2: #0d0a12;
-  --surface: rgba(18, 12, 24, 0.82);
-  --text: #fff0f6;
-  --text-muted: rgba(255, 200, 220, 0.65);
+  --accent: #0ea5e9;
+  --accent-light: #7dd3fc;
+  --accent-glow: rgba(14, 165, 233, 0.45);
+  --accent-soft: rgba(14, 165, 233, 0.12);
+  --bg: #06080a;
+  --bg2: #0a0c10;
+  --surface: rgba(15, 20, 28, 0.82);
+  --text: #f0f9ff;
+  --text-muted: rgba(186, 230, 253, 0.65);
   --radius-card: 24px;
   --blur: 18px;
   --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
@@ -50,15 +50,15 @@ body::before {
   background:
     radial-gradient(
       ellipse 80% 60% at 20% 10%,
-      rgba(180, 20, 80, 0.18) 0%,
+      rgba(14, 165, 233, 0.18) 0%,
       transparent 60%
     ),
     radial-gradient(
       ellipse 60% 70% at 80% 90%,
-      rgba(120, 0, 80, 0.14) 0%,
+      rgba(2, 132, 199, 0.14) 0%,
       transparent 60%
     ),
-    radial-gradient(ellipse 100% 100% at 50% 50%, #0d0a12 0%, #060608 100%);
+    radial-gradient(ellipse 100% 100% at 50% 50%, #0a0c10 0%, #06080a 100%);
   z-index: -2;
   pointer-events: none;
 }
@@ -70,27 +70,27 @@ body::after {
   background-image:
     radial-gradient(
       1px 1px at 20% 30%,
-      rgba(255, 150, 180, 0.35) 0%,
+      rgba(14, 165, 233, 0.35) 0%,
       transparent 100%
     ),
     radial-gradient(
       1px 1px at 80% 20%,
-      rgba(255, 180, 200, 0.25) 0%,
+      rgba(125, 211, 252, 0.25) 0%,
       transparent 100%
     ),
     radial-gradient(
       1px 1px at 50% 70%,
-      rgba(255, 120, 160, 0.3) 0%,
+      rgba(56, 189, 248, 0.3) 0%,
       transparent 100%
     ),
     radial-gradient(
       1px 1px at 10% 60%,
-      rgba(255, 160, 190, 0.2) 0%,
+      rgba(14, 165, 233, 0.2) 0%,
       transparent 100%
     ),
     radial-gradient(
       1px 1px at 90% 80%,
-      rgba(255, 100, 150, 0.25) 0%,
+      rgba(56, 189, 248, 0.25) 0%,
       transparent 100%
     );
   z-index: -1;
@@ -140,13 +140,13 @@ body::after {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: var(--pink-soft);
-  border: 1px solid rgba(255, 77, 141, 0.3);
+  background: var(--accent-soft);
+  border: 1px solid rgba(14, 165, 233, 0.3);
   border-radius: 999px;
   padding: 6px 18px;
   font-size: 0.78rem;
   font-weight: 500;
-  color: var(--pink-light);
+  color: var(--accent-light);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   margin-bottom: 28px;
@@ -161,7 +161,7 @@ body::after {
   font-weight: 700;
   line-height: 1.15;
   letter-spacing: -0.01em;
-  background: linear-gradient(135deg, #fff 0%, #ffaed0 40%, var(--pink) 100%);
+  background: linear-gradient(135deg, #fff 0%, #bae6fd 40%, var(--accent) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -201,10 +201,10 @@ body::after {
   cursor: pointer;
   letter-spacing: 0.02em;
   color: white;
-  background: linear-gradient(135deg, #c0006a 0%, #ff4d8d 50%, #ff85b3 100%);
+  background: linear-gradient(135deg, #0284c7 0%, #0ea5e9 50%, #38bdf8 100%);
   box-shadow:
-    0 0 0 0 var(--pink-glow),
-    0 8px 32px rgba(255, 77, 141, 0.38),
+    0 0 0 0 var(--accent-glow),
+    0 8px 32px rgba(14, 165, 233, 0.38),
     inset 0 1px 0 rgba(255, 255, 255, 0.18);
   transition: var(--transition);
   position: relative;
@@ -227,8 +227,8 @@ body::after {
 .btn-primary:hover {
   transform: translateY(-2px) scale(1.04);
   box-shadow:
-    0 0 0 6px rgba(255, 77, 141, 0.12),
-    0 16px 48px rgba(255, 77, 141, 0.5),
+    0 0 0 6px rgba(14, 165, 233, 0.12),
+    0 16px 48px rgba(14, 165, 233, 0.5),
     inset 0 1px 0 rgba(255, 255, 255, 0.22);
 }
 
@@ -242,20 +242,20 @@ body::after {
   gap: 8px;
   padding: 12px 30px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 77, 141, 0.4);
+  border: 1px solid rgba(14, 165, 233, 0.4);
   font-family: "Poppins", sans-serif;
   font-size: 0.9rem;
   font-weight: 500;
   cursor: pointer;
-  color: var(--pink-light);
-  background: rgba(255, 77, 141, 0.08);
+  color: var(--accent-light);
+  background: rgba(14, 165, 233, 0.08);
   backdrop-filter: blur(10px);
   transition: var(--transition);
 }
 
 .btn-secondary:hover {
-  background: rgba(255, 77, 141, 0.18);
-  border-color: rgba(255, 77, 141, 0.65);
+  background: rgba(14, 165, 233, 0.18);
+  border-color: rgba(14, 165, 233, 0.65);
   transform: scale(1.03);
 }
 
@@ -278,22 +278,22 @@ body::after {
   position: relative;
   cursor: pointer;
   animation: floatGift 3s ease-in-out infinite;
-  filter: drop-shadow(0 20px 50px rgba(255, 77, 141, 0.4));
+  filter: drop-shadow(0 20px 50px rgba(14, 165, 233, 0.4));
   transition: filter var(--transition);
   margin: 0 auto;
 }
 
 .gift-box:hover {
-  filter: drop-shadow(0 24px 60px rgba(255, 77, 141, 0.6));
+  filter: drop-shadow(0 24px 60px rgba(14, 165, 233, 0.6));
 }
 
 .gift-body {
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, #8a00c4, #ff3cac, #ff85b3);
+  background: linear-gradient(135deg, #075985, #0ea5e9, #38bdf8);
   border-radius: 22px;
   box-shadow:
-    0 20px 60px rgba(255, 0, 180, 0.35),
+    0 20px 60px rgba(14, 165, 233, 0.35),
     inset 0 1px 0 rgba(255, 255, 255, 0.15);
   position: absolute;
   z-index: 2;
@@ -303,14 +303,14 @@ body::after {
 .gift-lid {
   width: 105%;
   height: 48px;
-  background: linear-gradient(135deg, #b800e6, #ff5cff);
+  background: linear-gradient(135deg, #0ea5e9, #7dd3fc);
   position: absolute;
   top: -24px;
   left: -2.5%;
   border-radius: 16px 16px 0 0;
   z-index: 5;
   transition: 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
-  box-shadow: 0 -6px 20px rgba(200, 0, 255, 0.35);
+  box-shadow: 0 -6px 20px rgba(14, 165, 233, 0.35);
 }
 
 .gift-box.open .gift-lid {
@@ -323,7 +323,7 @@ body::after {
   background: linear-gradient(
     180deg,
     rgba(255, 255, 255, 0.95),
-    rgba(255, 214, 231, 0.8)
+    rgba(224, 242, 254, 0.8)
   );
   z-index: 4;
   border-radius: 4px;
@@ -367,7 +367,7 @@ body::after {
   background: linear-gradient(
     135deg,
     rgba(255, 255, 255, 0.9),
-    rgba(255, 210, 230, 0.7)
+    rgba(224, 242, 254, 0.7)
   );
   border-radius: 50% 0 0 50%;
   transform-origin: right center;
@@ -410,7 +410,7 @@ body::after {
   font-size: 90px;
   line-height: 1;
   animation: heartbeat 1.4s ease-in-out infinite;
-  filter: drop-shadow(0 0 30px rgba(255, 64, 129, 0.7));
+  filter: drop-shadow(0 0 30px rgba(14, 165, 233, 0.7));
   display: block;
 }
 
@@ -438,18 +438,18 @@ body::after {
 /* Calendar */
 .calendar-full {
   background: var(--surface);
-  border: 1px solid rgba(255, 77, 141, 0.2);
+  border: 1px solid rgba(14, 165, 233, 0.2);
   border-radius: var(--radius-card);
   padding: 24px;
   backdrop-filter: blur(var(--blur));
-  box-shadow: 0 8px 40px rgba(255, 77, 141, 0.15);
+  box-shadow: 0 8px 40px rgba(14, 165, 233, 0.15);
 }
 
 .calendar-title {
   font-family: "Playfair Display", serif;
   font-size: 1.3rem;
   font-weight: 600;
-  color: var(--pink-light);
+  color: var(--accent-light);
   margin-bottom: 16px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -464,11 +464,11 @@ body::after {
 
 .calendar-grid .day {
   padding: 7px 4px;
-  background: rgba(255, 77, 141, 0.06);
+  background: rgba(14, 165, 233, 0.06);
   border-radius: 8px;
   font-size: 0.72rem;
   font-weight: 600;
-  color: var(--pink-light);
+  color: var(--accent-light);
   letter-spacing: 0.04em;
   text-align: center;
   margin-top: 0;
@@ -492,11 +492,11 @@ body::after {
 }
 
 .special {
-  background: linear-gradient(135deg, #ff4d8d, #ff85b3) !important;
+  background: linear-gradient(135deg, #0ea5e9, #7dd3fc) !important;
   color: white !important;
   font-weight: 700 !important;
   cursor: pointer;
-  box-shadow: 0 0 18px rgba(255, 77, 141, 0.65);
+  box-shadow: 0 0 18px rgba(14, 165, 233, 0.65);
   animation: pulseSpecial 1.6s ease-in-out infinite;
   font-size: 0.75rem !important;
 }
@@ -505,11 +505,11 @@ body::after {
   0%,
   100% {
     transform: scale(1);
-    box-shadow: 0 0 12px rgba(255, 77, 141, 0.5);
+    box-shadow: 0 0 12px rgba(14, 165, 233, 0.5);
   }
   50% {
     transform: scale(1.12);
-    box-shadow: 0 0 28px rgba(255, 77, 141, 0.9);
+    box-shadow: 0 0 28px rgba(14, 165, 233, 0.9);
   }
 }
 
@@ -517,7 +517,7 @@ body::after {
   font-family: "Playfair Display", serif;
   font-size: clamp(1.4rem, 4vw, 2rem);
   font-style: italic;
-  background: linear-gradient(135deg, #fff, #ffaed0);
+  background: linear-gradient(135deg, #fff, #bae6fd);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -534,7 +534,7 @@ body::after {
 /* Dana Surprise */
 #danaSurprise {
   background: var(--surface);
-  border: 1px solid rgba(255, 77, 141, 0.25);
+  border: 1px solid rgba(14, 165, 233, 0.25);
   border-radius: var(--radius-card);
   padding: 24px 32px;
   backdrop-filter: blur(var(--blur));
@@ -543,7 +543,7 @@ body::after {
 
 #danaSurprise h3 {
   font-size: 1.1rem;
-  color: var(--pink-light);
+  color: var(--accent-light);
   margin-top: 0;
 }
 
@@ -589,20 +589,20 @@ body::after {
 
 .closing-card {
   background: var(--surface);
-  border: 1px solid rgba(255, 77, 141, 0.2);
+  border: 1px solid rgba(14, 165, 233, 0.2);
   border-radius: var(--radius-card);
   padding: 44px 40px;
   max-width: 440px;
   backdrop-filter: blur(var(--blur));
   box-shadow:
-    0 8px 60px rgba(255, 77, 141, 0.12),
+    0 8px 60px rgba(14, 165, 233, 0.12),
     inset 0 1px 0 rgba(255, 255, 255, 0.07);
   position: relative;
   overflow: hidden;
 }
 
 .closing-card::before {
-  content: "❤";
+  content: "⭐";
   position: absolute;
   top: -20px;
   right: -10px;
@@ -628,7 +628,7 @@ body::after {
   margin-top: 24px;
   font-size: 0.85rem;
   font-style: normal;
-  color: var(--pink-light);
+  color: var(--accent-light);
   opacity: 0.8;
   letter-spacing: 0.04em;
 }
@@ -642,9 +642,9 @@ body::after {
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 77, 141, 0.4);
-  background: rgba(255, 77, 141, 0.1);
-  color: var(--pink-light);
+  border: 1px solid rgba(14, 165, 233, 0.4);
+  background: rgba(14, 165, 233, 0.1);
+  color: var(--accent-light);
   font-size: 18px;
   cursor: pointer;
   backdrop-filter: blur(12px);
@@ -652,11 +652,11 @@ body::after {
   align-items: center;
   justify-content: center;
   transition: var(--transition);
-  box-shadow: 0 4px 20px rgba(255, 77, 141, 0.15);
+  box-shadow: 0 4px 20px rgba(14, 165, 233, 0.15);
 }
 
 #music-btn:hover {
-  background: rgba(255, 77, 141, 0.22);
+  background: rgba(14, 165, 233, 0.22);
   transform: scale(1.1);
 }
 
@@ -667,10 +667,10 @@ body::after {
 @keyframes musicPulse {
   0%,
   100% {
-    box-shadow: 0 0 0 0 rgba(255, 77, 141, 0.4);
+    box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.4);
   }
   50% {
-    box-shadow: 0 0 0 8px rgba(255, 77, 141, 0);
+    box-shadow: 0 0 0 8px rgba(14, 165, 233, 0);
   }
 }
 
@@ -690,15 +690,15 @@ body::after {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: rgba(255, 77, 141, 0.25);
-  border: 1px solid rgba(255, 77, 141, 0.4);
+  background: rgba(14, 165, 233, 0.25);
+  border: 1px solid rgba(14, 165, 233, 0.4);
   cursor: pointer;
   transition: var(--transition);
 }
 
 .dot.active {
-  background: var(--pink);
-  box-shadow: 0 0 10px var(--pink-glow);
+  background: var(--accent);
+  box-shadow: 0 0 10px var(--accent-glow);
   transform: scale(1.3);
 }
 

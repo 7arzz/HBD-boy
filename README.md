@@ -1,16 +1,16 @@
-# 🎂 Happy Birthday Digital Card
+# 🎂 Happy Birthday Digital Card (Midnight Blue Edition)
 
-Ucapan ulang tahun digital yang cantik, romantis, dan interaktif — lengkap dengan animasi hati, hujan ❤️, kartu pesan, dan musik latar.
+Ucapan ulang tahun digital yang elegan, premium, dan interaktif — lengkap dengan animasi bintang, partikel ✨, kartu pesan, dan musik latar dengan tema Midnight Blue & Cyan yang maskulin.
 
 ---
 
 ## ✨ Fitur
 
-- 🎁 Kotak hadiah interaktif dengan konfeti
-- ❤️ Animasi hati besar dari teks *"I love you"*
+- 🎁 Kotak hadiah interaktif dengan konfeti biru/cyan
+- ⭐ Animasi bintang besar dari teks *"HBD ✨"*
 - 💌 Kartu pesan yang bisa digeser (swipe/klik)
-- 🎵 Musik latar on/off
-- 📅 Kalender dengan tanggal ulang tahun yang ditandai
+- 🎵 Musik latar on/off (Ambient Pad)
+- 📅 Kalender dengan tanggal ulang tahun yang ditandai (Highlight Cyan)
 - 📱 Responsif di semua ukuran layar (HP, tablet, laptop)
 
 ---
@@ -30,26 +30,29 @@ Cukup buka file `index.html` di browser (Chrome / Firefox / Safari).
 Cari teks `[nama]` di kedua file berikut dan ganti dengan nama yang kamu inginkan:
 
 **File: `index.html`**
+
 ```html
 <!-- Baris 5 -->
 <title>Happy Birthday [nama] ✨</title>
 
 <!-- Baris 37 -->
-Happy Birthday<br/>[nama] 🌸
+Happy Birthday<br/>[nama] ✨
 ```
 
 **File: `love.html`**
+
 ```html
 <!-- Baris 6 -->
-<title>For You, [nama] 💌</title>
+<title>For You, [nama] ✨</title>
 ```
 
 Juga di dalam pesan kartu (array `MESSAGES` di `love.html`), ada beberapa pesan yang menggunakan `[nama]` — ganti semua dengan nama yang sesuai.
 
 > 💡 **Tip cepat:** Gunakan fitur **Find & Replace** di Notepad / VS Code:
+>
 > - Tekan `Ctrl + H`
 > - Cari: `[nama]`
-> - Ganti dengan: nama penerima (contoh: `Bella`)
+> - Ganti dengan: nama penerima (contoh: `Alex`)
 > - Klik **Replace All**
 
 ---
@@ -57,21 +60,26 @@ Juga di dalam pesan kartu (array `MESSAGES` di `love.html`), ada beberapa pesan 
 ### 2. Ganti Tanggal Ulang Tahun
 
 **File: `index.html`** — ubah badge tanggal:
+
 ```html
 <!-- Baris sekitar 33 -->
 <span class="badge">🎂 January 31 · Special Day</span>
 ```
+
 Ganti `January 31` dengan bulan dan tanggal yang sesuai.
 
 **File: `index.html`** — ubah judul kalender:
+
 ```html
 <div class="calendar-title">January 2025</div>
 ```
 
 Lalu sesuaikan juga tanggal yang diberi highlight (class `special`):
+
 ```html
-<span class="special">31 ❤️</span>
+<span class="special">31 ⭐</span>
 ```
+
 Ganti angka `31` dengan tanggal ulang tahun yang benar.
 
 > ⚠️ Kalender di-*hardcode* (bukan otomatis), jadi pastikan urutan hari di grid sesuai dengan bulan yang dipilih.
@@ -96,8 +104,9 @@ const MESSAGES = [
 - Gunakan `<br/>` untuk pindah baris di dalam satu kartu
 
 **Contoh:**
+
 ```javascript
-"Selamat ulang tahun, Bella! 🎂<br/>Semoga selalu bahagia ya 💕",
+"Selamat ulang tahun, Alex! 🎂<br/>Semoga selalu sukses ya ✨",
 ```
 
 ---
@@ -105,14 +114,16 @@ const MESSAGES = [
 ### 4. Ganti Pesan di Halaman Utama
 
 **File: `index.html`** — edit teks pembuka:
+
 ```html
 <p>
   Udah nambah umur aja nihh...<br/>
-  Semoga semua doa-doamu terkabul ya 💕
+  Semoga semua doa-doamu terkabul ya 🥂
 </p>
 ```
 
-Dan teks penutup:
+And teks penutup:
+
 ```html
 <p>
   Semoga hidup selalu<br/>
@@ -127,8 +138,8 @@ Dan teks penutup:
 ```
 HBD/
 ├── index.html   ← Halaman utama (opening, hadiah, kalender, penutup)
-├── love.html    ← Halaman animasi hati + kartu pesan
-├── style.css    ← Semua tampilan halaman utama
+├── love.html    ← Halaman animasi bintang + kartu pesan
+├── style.css    ← Semua tampilan halaman utama (Midnight Blue Theme)
 └── script.js    ← Logika halaman utama (navigasi, partikel, musik)
 ```
 
@@ -138,11 +149,11 @@ HBD/
 
 Kamu bisa share dengan beberapa cara:
 
-| Cara | Keterangan |
-|---|---|
-| **Kirim folder** | Zip semua file → kirim via WhatsApp / Google Drive |
-| **GitHub Pages** | Upload ke GitHub → aktifkan Pages → bagikan link |
-| **Netlify / Vercel** | Drag & drop folder → dapat link gratis |
+| Cara                 | Keterangan                                         |
+| -------------------- | -------------------------------------------------- |
+| **Kirim folder**     | Zip semua file → kirim via WhatsApp / Google Drive |
+| **GitHub Pages**     | Upload ke GitHub → aktifkan Pages → bagikan link   |
+| **Netlify / Vercel** | Drag & drop folder → dapat link gratis             |
 
 > Jika ingin link yang bisa dibuka langsung dari HP tanpa install, gunakan **GitHub Pages** atau **Netlify** (gratis).
 
@@ -159,7 +170,7 @@ A: Butuh internet saat pertama kali dibuka (untuk memuat font & animasi dari CDN
 **Q: Musik tidak keluar?**  
 A: Klik tombol 🎵 di pojok kanan atas. Browser memerlukan interaksi pengguna sebelum memainkan audio.
 
-**Q: Animasi hati tidak muncul?**  
+**Q: Animasi bintang tidak muncul?**  
 A: Tunggu sekitar 10–12 detik, animasi akan muncul secara otomatis.
 
 ---
@@ -170,4 +181,4 @@ Hubungi penjual melalui platform tempat kamu membeli produk ini.
 
 ---
 
-*Made with ❤️ — Digital Birthday Card*
+*Made with ✨ — Digital Birthday Card (Men Edition)*
