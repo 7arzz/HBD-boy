@@ -1,0 +1,7 @@
+.frame header a:hover, .music:hover { color: var(--gold); }
+nav a:focus-visible::before { background: var(--white); }
+@media (max-width: 360px) {
+  footer { letter-spacing: 0; }
+  .controls { gap: 10px; }
+  .action { padding-inline: 18px; }
+}
